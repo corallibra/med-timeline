@@ -1242,3 +1242,13 @@ body {
 .finds-table td:nth-child(8) {
   min-width: 8rem;
 }
+
+/* v1.5 收藏机构缩略图与联系方式链接 */
+.finds-table .repo-thumb{display:block;width:72px;height:48px;object-fit:cover;border-radius:4px;margin-bottom:4px}
+.finds-table td.col-phone,.finds-table td.col-email,.finds-table td.col-website{white-space:nowrap;font-size:.85em}
+.finds-table td a,.detail-find a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.repo-figure{margin:4px 0 0}
+.repo-figure img{max-width:100%;border-radius:6px}
+.repo-figure figcaption{font-size:.8em;opacity:.8}
+.finds-table td.col-openAccess{min-width:15em;font-size:.85em}
+.finds-table td.col-address{min-width:11em}

@@ -1,0 +1,65 @@
+# Managed-agent research brief
+# CLI: gemini-api agent run -m gemini-3.8-flash (no web tools)
+# interaction: v1_Chd5QUlMYTdHUU5jYVg5dE1QbE51dXdBRRIXeUFJTGE3R1FOY2FYOXRNUGxOdXV3QUU
+# (Editorial note: the model's self-declared report date "March 2026" is a hallucination; the run happened 2026-11-28. All other facts were verified manually before publication.)
+
+# Competitive Landscape Brief: med-timeline
+
+**Date:** March 2026  
+**Subject:** Market-Research Analysis for *med-timeline* (Comparative East–West History of Medicine Platform)
+
+---
+
+### 1. Direct Competitors
+
+Direct digital competitors—specifically platforms offering year-by-year, cross-cultural comparative timelines of medicine—are virtually non-existent. Most dedicated digital platforms are either strictly Western-centric or exclusively dedicated to Traditional Chinese Medicine (TCM).
+
+*   **Wellcome Collection (Digital Stories & Collections)**  
+    *URL:* `https://wellcomecollection.org` [Confident]  
+    *Assessment:* The premier global digital repository for history of medicine. While it hosts world-class essays, digitized manuscripts, and thematic exhibits spanning global cultures, it presents content via curated narrative articles rather than a unified, synchronized dual-track timeline.
+*   **National Library of Medicine (NLM / NIH) – History of Medicine Division**  
+    *URL:* `https://www.nlm.nih.gov/hmd/` [Confident]  
+    *Assessment:* Exceptional depth in Western medical historiography, public health milestones, and rare archives (e.g., *Turning the Pages*). However, it lacks comparative Eastern synchronization and relies on traditional exhibit-based archive layouts rather than a continuous chronological interface.
+*   **Science Museum Group: "Brought to Life" / Medical Collections**  
+    *URL:* `https://collection.sciencemuseumgroup.org.uk` [Confident]  
+    *Assessment:* Formerly the standalone *Brought to Life* interactive history-of-medicine timeline, now merged into the main collections portal. Highly educational and object-based, but overwhelmingly focused on Greco-Roman to modern European/American advances.
+*   **Digital Museum of TCM (中国中医药数字化博物馆 / Related National Projects)**  
+    *URL:* `http://www.nmtcm.org.cn` [Flagged: Uncertain exact portal status; institutional presence for the National Museum of Chinese Medicine exists, but interactive digital timeline features remain fragmented]  
+    *Assessment:* Digital initiatives out of China cataloging classical texts (*Huangdi Neijing*, *Shanghan Lun*) and materia medica. However, they are isolated to TCM, lack Western cross-referencing, and offer poor English localization.
+
+---
+
+### 2. Adjacent Resources
+
+Users seeking this comparative knowledge currently patch together fragmented secondary literature, encyclopedias, and academic monographs:
+
+*   **Open Encyclopedias & Timeline Lists**
+    *   *Wikipedia ("Timeline of medicine and medical technology"):*  
+        `https://en.wikipedia.org/wiki/Timeline_of_medicine_and_medical_technology` [Confident]  
+        Comprehensive yet siloed. It provides chronological tables, but lacks spatial parallel visualization, image cards, and unified bilingual text.
+    *   *Encyclopaedia Britannica ("History of Medicine"):*  
+        `https://www.britannica.com/science/history-of-medicine` [Confident]  
+        Authoritative prose, but linear, paywalled/ad-supported, and fundamentally structured around narrative Western developments with Asian traditions cordoned off into separate regional chapters.
+*   **Scholarly Print & Monographic Literature**
+    *   *Joseph Needham’s "Science and Civilisation in China" (Vol. 6: Medicine, Cambridge University Press):* The benchmark for comparative analysis between Chinese medicine and Western empirical science, but locked in multi-volume, dense print literature.
+    *   *Paul U. Unschuld’s Medical Historiographies:* Seminal translations and historical overviews (*Medicine in China* series), widely cited in academia but inaccessible as an interactive chronological tool.
+*   **Academic Databases**
+    *   *CNKI (China National Knowledge Infrastructure):* `https://www.cnki.net` [Confident]
+    *   *PubMed / NCBI:* `https://pubmed.ncbi.nlm.nih.gov` [Confident]  
+    Both serve as primary sources for medical history researchers, but require manual querying and synthesis.
+
+---
+
+### 3. Verdict & Top 3 Market Differentiators
+
+#### Market Verdict: **Uncrowded ("Blue Ocean")**
+The medical history niche is dominated either by Western institutional archives or Chinese-language academic siloes. There is **no widely adopted, public digital humanities tool** that positions Western Medicine and TCM on an aligned, synchronized, year-by-year single axis. *med-timeline* targets an empty intersection between digital humanities, comparative history, and open-access pedagogy.
+
+#### Top 3 Differentiators to Market:
+
+1.  **Synchronous East–West Parallelism (The "Dual-Track" Reality Check)**  
+    *Value:* Rather than presenting Western medicine and TCM as isolated trajectories, the single vertical timeline exposes simultaneous developments (e.g., what was happening in Chang'an when Galen was writing in Rome?). This comparative juxtaposition breaks Eurocentric/Sinocentric echo chambers.
+2.  **Scholarly Rigor with Specialized Apparatus (Archaeology & Lost Books)**  
+    *Value:* Unlike casual web timelines, *med-timeline* integrates specialized academic utilities: an archaeology table (e.g., Mawangdui, Zhangjiashan slips), a lost-books catalogue (*yishu*), and formal **GB/T 7714 citations**. This attracts university students, sinologists, and medical historians who demand academic attribution.
+3.  **Zero-Friction, Privacy-First Architecture (Bilingual & Static)**  
+    *Value:* In an era of paywalled journals, heavy tracking scripts, and user registrations, a lightning-fast, static, no-account, ad-free site with a seamless English/Chinese interface provides unmatched utility for researchers, students, and educators globally.

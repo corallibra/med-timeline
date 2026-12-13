@@ -22,8 +22,11 @@
     ["repository", "colRepo"],
     ["openAccess", "colOpen"],
     ["address", "colAddr"],
-    ["contact", "colContact"],
+    ["phone", "colPhone"],
+    ["email", "colEmail"],
+    ["website", "colWeb"],
   ];
+  const LINK_FIELDS = { phone: 1, email: 1, website: 1 };
 
   const UI = {
     zh: {
@@ -38,6 +41,10 @@
       imgCredit: "图片",
       imgSource: "来源：Wikimedia Commons",
       colContact: "联系方式",
+      colPhone: "电话",
+      colEmail: "邮箱",
+      colWeb: "官网",
+      repoPhoto: "收藏机构 / 遗址照片",
       lostTitle: "佚书辑录",
       lostNote: "仅见于史志著录、原书已失传的古籍，列此存目，不作为时间轴事件",
       lostEra: "时代",
@@ -117,6 +124,10 @@
       imgCredit: "Image",
       imgSource: "Source: Wikimedia Commons",
       colContact: "Contact",
+      colPhone: "Phone",
+      colEmail: "Email",
+      colWeb: "Website",
+      repoPhoto: "Repository / site photo",
       lostTitle: "Lost Works",
       lostNote: "Works known only from bibliographic records in historical catalogues; the originals do not survive. Listed for reference, not as timeline events.",
       lostEra: "Era",
@@ -306,6 +317,11 @@
       refs: Array.isArray(ev.refs) ? ev.refs : [],
       image: ev.image && ev.image.src ? ev.image : null,
       contact: ev.contact || "",
+      phone: ev.phone || "",
+      email: ev.email || "",
+      website: ev.website || "",
+      openAccess_en: ev.openAccess_en || "",
+      repoImage: ev.repoImage && ev.repoImage.src ? ev.repoImage : null,
     };
   }
 
@@ -344,8 +360,44 @@
   }
 
   function findFieldValue(ev, key) {
-    if (key === "openAccess") return openAccessLabel(ev.openAccess);
+    if (key === "openAccess") {
+      if (state.lang === "en" && String(ev.openAccess_en || "").trim()) return String(ev.openAccess_en).trim();
+      return openAccessLabel(ev.openAccess);
+    }
     return fieldText(ev, key).trim();
+  }
+
+  function splitMulti(v) {
+    return String(v || "").split(/\s*[；;]\s*|\s+\/\s+|\s*,\s+(?=https?:)/).map(function (x) { return x.trim(); }).filter(Boolean);
+  }
+
+  function linkHtml(key, value) {
+    if (!LINK_FIELDS[key]) return escapeHtml(value);
+    return splitMulti(value).map(function (part) {
+      if (key === "email") {
+        const m = part.match(/[\w.+-]+@[\w-]+(\.[\w-]+)+/);
+        return m ? '<a href="mailto:' + escapeAttr(m[0]) + '">' + escapeHtml(part) + "</a>" : escapeHtml(part);
+      }
+      if (key === "website") {
+        const m = part.match(/https?:\/\/[^\s，,；;）)]+/);
+        if (!m) return escapeHtml(part);
+        const shown = part.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
+        return '<a href="' + escapeAttr(m[0]) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(shown) + "</a>";
+      }
+      const m = part.match(/\+?[\d][\d\s()-]{5,}\d/);
+      if (!m) return escapeHtml(part);
+      const tel = m[0].replace(/[^\d+]/g, "");
+      return escapeHtml(part.slice(0, m.index)) + '<a href="tel:' + escapeAttr(tel) + '">' + escapeHtml(m[0]) + "</a>" + escapeHtml(part.slice(m.index + m[0].length));
+    }).join("<br>");
+  }
+
+  function figureHtml(im, fallbackAlt) {
+    const cap = state.lang === "en" ? (im.caption_en || im.caption) : (im.caption || im.caption_en);
+    const credit = [im.author, im.license].filter(Boolean).join(" · ");
+    return '<a href="' + escapeAttr(im.page) + '" target="_blank" rel="noopener noreferrer">' +
+      '<img loading="lazy" onerror="this.parentNode.style.display=\'none\'" src="' + escapeAttr(im.src) + '" alt="' + escapeAttr(cap || fallbackAlt) + '" /></a>' +
+      '<figcaption>' + (cap ? escapeHtml(cap) + "<br>" : "") +
+      '<span class="img-credit">' + escapeHtml(t("imgCredit") + "：" + credit) + ' · <a href="' + escapeAttr(im.page) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(t("imgSource")) + "</a></span></figcaption>";
   }
 
   function findRows(ev) {
@@ -372,7 +424,8 @@
           ev.yearLabel, ev.yearLabel_en,
           ev.foundDate, ev.foundDate_en, ev.foundSite, ev.foundSite_en,
           ev.material, ev.material_en, ev.repository, ev.repository_en,
-          ev.address, ev.address_en, ev.openAccess,
+          ev.address, ev.address_en, ev.openAccess, ev.openAccess_en,
+          ev.phone, ev.email, ev.website,
         ]
           .concat(ev.people, ev.people_en, ev.works, ev.works_en, ev.tags, ev.tags_en, ev.sources, ev.sources_en)
           .join(" ")
@@ -638,7 +691,16 @@
       .map(function (ev) {
         const sideClass = ev.side === "west" ? "side-west" : "side-east";
         const cells = FIND_FIELDS.map(function (pair) {
-          return "<td>" + escapeHtml(findFieldValue(ev, pair[0])) + "</td>";
+          const val = findFieldValue(ev, pair[0]);
+          let html = linkHtml(pair[0], val);
+          if (pair[0] === "openAccess" && val.length > 24) {
+            const short = val.split(/[；;。]/)[0].slice(0, 24);
+            html = '<span title="' + escapeAttr(val) + '">' + escapeHtml(short) + (short.length < val.length ? "…" : "") + "</span>";
+          }
+          if (pair[0] === "repository" && ev.repoImage) {
+            html = '<img class="repo-thumb" loading="lazy" alt="" src="' + escapeAttr(ev.repoImage.thumb || ev.repoImage.src) + '" onerror="this.remove()" />' + html;
+          }
+          return '<td class="col-' + pair[0] + '">' + html + "</td>";
         }).join("");
         const label = fieldText(ev, "title");
         return (
@@ -675,15 +737,8 @@
     const fig = $("#detail-figure");
     if (fig) {
       if (ev.image) {
-        const im = ev.image;
-        const cap = state.lang === "en" ? (im.caption_en || im.caption) : (im.caption || im.caption_en);
-        const credit = [im.author, im.license].filter(Boolean).join(" · ");
         fig.hidden = false;
-        fig.innerHTML =
-          '<a href="' + escapeAttr(im.page) + '" target="_blank" rel="noopener noreferrer">' +
-          '<img loading="lazy" onerror="this.parentNode.style.display=\'none\'" src="' + escapeAttr(im.src) + '" alt="' + escapeAttr(cap || fieldText(ev, "title")) + '" /></a>' +
-          '<figcaption>' + (cap ? escapeHtml(cap) + "<br>" : "") +
-          '<span class="img-credit">' + escapeHtml(t("imgCredit") + "：" + credit) + ' · <a href="' + escapeAttr(im.page) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(t("imgSource")) + "</a></span></figcaption>";
+        fig.innerHTML = figureHtml(ev.image, fieldText(ev, "title"));
       } else {
         fig.hidden = true;
         fig.innerHTML = "";
@@ -701,9 +756,12 @@
       findSec.hidden = false;
       findEl.innerHTML = rows
         .map(function (row) {
-          return "<dt>" + escapeHtml(t(row.labelKey)) + "</dt><dd>" + escapeHtml(row.value) + "</dd>";
+          return "<dt>" + escapeHtml(t(row.labelKey)) + "</dt><dd>" + linkHtml(row.key, row.value) + "</dd>";
         })
-        .join("");
+        .join("") +
+        (ev.repoImage
+          ? '<dt>' + escapeHtml(t("repoPhoto")) + '</dt><dd><figure class="repo-figure">' + figureHtml(ev.repoImage, fieldText(ev, "repository")) + "</figure></dd>"
+          : "");
     } else {
       findSec.hidden = true;
       findEl.innerHTML = "";

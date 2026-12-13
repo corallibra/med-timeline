@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="med-timeline mascot: a friendly tortoise standing beside a vertical timeline, its shell showing a stethoscope (west, blue) and an open book (east, red)">
+  <!-- background: parchment -->
+  <rect width="512" height="512" rx="24" fill="#f6f3ee"/>
+
+  <!-- vertical timeline -->
+  <line x1="88" y1="64" x2="88" y2="448" stroke="#8a7f72" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="88" cy="64" r="8" fill="#8a7f72"/>
+  <circle cx="88" cy="448" r="8" fill="#8a7f72"/>
+  <!-- year ticks -->
+  <g stroke="#b0a498" stroke-width="5" stroke-linecap="round">
+    <line x1="72" y1="128" x2="104" y2="128"/>
+    <line x1="72" y1="192" x2="104" y2="192"/>
+    <line x1="72" y1="320" x2="104" y2="320"/>
+    <line x1="72" y1="384" x2="104" y2="384"/>
+  </g>
+  <!-- highlighted tick the mascot points to -->
+  <line x1="72" y1="256" x2="104" y2="256" stroke="#8b2e2e" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="88" cy="256" r="10" fill="#8b2e2e"/>
+
+  <!-- tortoise -->
+  <!-- tail -->
+  <path d="M176 352 q-26 10 -34 28 q22 -6 40 -14 z" fill="#fffcf8" stroke="#1a1612" stroke-width="7" stroke-linejoin="round"/>
+  <!-- legs -->
+  <g fill="#fffcf8" stroke="#1a1612" stroke-width="7" stroke-linejoin="round">
+    <rect x="200" y="344" width="44" height="56" rx="20"/>
+    <rect x="330" y="344" width="44" height="56" rx="20"/>
+  </g>
+  <!-- front head (right) -->
+  <g>
+    <circle cx="414" cy="248" r="52" fill="#fffcf8" stroke="#1a1612" stroke-width="7"/>
+    <!-- eyes -->
+    <circle cx="402" cy="234" r="7" fill="#1a1612"/>
+    <circle cx="436" cy="234" r="7" fill="#1a1612"/>
+    <circle cx="404.5" cy="231.5" r="2.2" fill="#f6f3ee"/>
+    <circle cx="438.5" cy="231.5" r="2.2" fill="#f6f3ee"/>
+    <!-- smile -->
+    <path d="M404 262 q12 10 24 0" fill="none" stroke="#1a1612" stroke-width="5" stroke-linecap="round"/>
+    <!-- blush -->
+    <circle cx="392" cy="254" r="7" fill="#e0b8b0" opacity="0.7"/>
+    <circle cx="448" cy="254" r="7" fill="#e0b8b0" opacity="0.7"/>
+    <!-- little cap: a flat brim hat hinting "wise keeper of records" -->
+    <path d="M382 208 q32 -18 64 0 l-4 10 q-28 -12 -56 0 z" fill="#1e5a8a" stroke="#1a1612" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+  <!-- shell -->
+  <ellipse cx="300" cy="296" rx="118" ry="92" fill="#fffcf8" stroke="#1a1612" stroke-width="8"/>
+  <!-- west panel (left): stethoscope glyph, blue -->
+  <path d="M300 206 a114 90 0 0 0 -114 90 a114 90 0 0 0 114 90 z" fill="#e8f2fa" stroke="#1a1612" stroke-width="6"/>
+  <g stroke="#1e5a8a" stroke-width="8" fill="none" stroke-linecap="round">
+    <path d="M240 252 v28 q0 22 24 22 q24 0 24 -22 v-10"/>
+    <circle cx="288" cy="248" r="12" fill="#e8f2fa"/>
+    <line x1="288" y1="248" x2="288" y2="224" stroke="#1e5a8a" stroke-width="6"/>
+  </g>
+  <!-- east panel (right): open book glyph, red -->
+  <path d="M300 206 a114 90 0 0 1 114 90 a114 90 0 0 1 -114 90 z" fill="#faf0ee" stroke="#1a1612" stroke-width="6"/>
+  <g stroke="#8b2e2e" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M352 272 q-24 -12 -40 -4 v40 q16 -8 40 4 z"/>
+    <path d="M352 272 q24 -12 40 -4 v40 q-16 -8 -40 4 z"/>
+    <line x1="352" y1="272" x2="352" y2="312"/>
+  </g>
+  <!-- shell seam -->
+  <line x1="300" y1="206" x2="300" y2="386" stroke="#1a1612" stroke-width="6"/>
+  <!-- shell rim line -->
+  <path d="M196 330 q104 44 208 0" fill="none" stroke="#1a1612" stroke-width="5" opacity="0.35"/>
+
+  <!-- pointer stick from front leg to highlighted tick -->
+  <line x1="352" y1="336" x2="104" y2="256" stroke="#8a7f72" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="104" cy="256" r="7" fill="#8a7f72"/>
+</svg>

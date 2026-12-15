@@ -46,6 +46,10 @@
                 <input type="checkbox" id="draft-archaeology" />
                 <span data-i18n="archOnly">仅考古证据</span>
               </label>
+              <label class="filter-check">
+                <input type="checkbox" id="draft-pending" />
+                <span data-i18n="pendingOnly">仅待考据</span>
+              </label>
               <div class="tag-filters-label" data-i18n="tagsLabel">标签</div>
               <div class="tag-filters" id="tag-filters"></div>
               <div class="popover-actions">
@@ -117,6 +121,14 @@
         <h3 data-i18n="archSection">考古资料</h3>
         <dl class="find-dl" id="detail-find"></dl>
       </section>
+      <section class="detail-section detail-pending" id="detail-pending-sec" hidden>
+        <h3 data-i18n="pendingLabel">待考据说明</h3>
+        <p id="detail-pending"></p>
+      </section>
+      <section class="detail-section" id="detail-hold-sec" hidden>
+        <h3 data-i18n="holdingsLabel">收藏机构</h3>
+        <ul class="hold-list" id="detail-hold"></ul>
+      </section>
       <section class="detail-section" id="detail-people-sec" hidden>
         <h3 data-i18n="people">相关人物</h3>
         <ul id="detail-people"></ul>
@@ -140,6 +152,26 @@
       <p class="detail-meta" id="detail-meta"></p>
     </div>
   </aside>
+
+  <section class="lost-section repos-section" id="repos-section" hidden>
+    <h2 class="lost-title" data-i18n="reposTitle">收藏机构名录</h2>
+    <p class="lost-note" data-i18n="reposNote">收藏本站所列古籍、医籍与出土文献的图书馆、档案馆和博物馆；联系方式取自各机构官网，查不到的留空</p>
+    <div class="lost-wrap">
+      <table class="lost-table repos-table">
+        <thead>
+          <tr>
+            <th data-i18n="repoName" scope="col">机构</th>
+            <th data-i18n="repoType" scope="col">类型</th>
+            <th data-i18n="colAddr" scope="col">地址</th>
+            <th data-i18n="colContact" scope="col">联系方式</th>
+            <th data-i18n="colOpen" scope="col">开放</th>
+            <th data-i18n="repoNoteCol" scope="col">相关馆藏</th>
+          </tr>
+        </thead>
+        <tbody id="repos-body"></tbody>
+      </table>
+    </div>
+  </section>
 
   <section class="lost-section" id="lost-section" hidden>
     <h2 class="lost-title" data-i18n="lostTitle">佚书辑录</h2>

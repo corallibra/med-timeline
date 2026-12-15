@@ -42,6 +42,17 @@
       imgSource: "来源：Wikimedia Commons",
       colContact: "联系方式",
       colPhone: "电话",
+      pendingBadge: "待考据",
+      pendingTitle: "尚未找到可公开核查的出处",
+      pendingLabel: "待考据说明",
+      pendingDefault: "暂未检得可公开核查的现代整理本、数字化本或研究文献，内容据用户提供书目整理，有待考据。",
+      holdingsLabel: "收藏机构",
+      reposTitle: "收藏机构名录",
+      reposNote: "收藏本站所列古籍、医籍与出土文献的图书馆、档案馆和博物馆；联系方式取自各机构官网，查不到的留空",
+      repoName: "机构",
+      repoType: "类型",
+      repoNoteCol: "相关馆藏",
+      pendingOnly: "仅待考据",
       colEmail: "邮箱",
       colWeb: "官网",
       repoPhoto: "收藏机构 / 遗址照片",
@@ -125,6 +136,17 @@
       imgSource: "Source: Wikimedia Commons",
       colContact: "Contact",
       colPhone: "Phone",
+      pendingBadge: "Unverified",
+      pendingTitle: "No publicly verifiable source found yet",
+      pendingLabel: "Verification note",
+      pendingDefault: "No publicly verifiable modern edition, digitised copy or study has been found yet; details follow the user-supplied catalogue and await verification.",
+      holdingsLabel: "Holding institutions",
+      reposTitle: "Holding institutions",
+      reposNote: "Libraries, archives and museums holding the books, manuscripts and excavated texts listed here; contact details come from each institution's official website and are left blank where not found",
+      repoName: "Institution",
+      repoType: "Type",
+      repoNoteCol: "Relevant holdings",
+      pendingOnly: "Unverified only",
       colEmail: "Email",
       colWeb: "Website",
       repoPhoto: "Repository / site photo",
@@ -201,8 +223,10 @@
     events: [],
     allTags: [],
     tagEn: new Map(),
-    filters: { side: "all", archaeology: false, search: "", tags: new Set() },
-    draft: { archaeology: false, tags: new Set() },
+    filters: { side: "all", archaeology: false, pending: false, search: "", tags: new Set() },
+    draft: { archaeology: false, pending: false, tags: new Set() },
+    repos: [],
+    repoIndex: new Map(),
     popoverOpen: false,
     activeId: null,
     lang: "zh",
@@ -322,6 +346,11 @@
       website: ev.website || "",
       openAccess_en: ev.openAccess_en || "",
       repoImage: ev.repoImage && ev.repoImage.src ? ev.repoImage : null,
+      pending: !!ev.pending,
+      pendingNote: ev.pendingNote || "",
+      pendingNote_en: ev.pendingNote_en || "",
+      holdings: Array.isArray(ev.holdings) ? ev.holdings : [],
+      holdingsOther: Array.isArray(ev.holdingsOther) ? ev.holdingsOther : [],
     };
   }
 
@@ -412,6 +441,7 @@
     const f = state.filters;
     if (f.side !== "all" && ev.side !== f.side) return false;
     if (f.archaeology && !ev.archaeology) return false;
+    if (f.pending && !ev.pending) return false;
     if (f.tags.size > 0) {
       const has = Array.from(f.tags).every(function (tag) { return ev.tags.includes(tag); });
       if (!has) return false;
@@ -425,7 +455,7 @@
           ev.foundDate, ev.foundDate_en, ev.foundSite, ev.foundSite_en,
           ev.material, ev.material_en, ev.repository, ev.repository_en,
           ev.address, ev.address_en, ev.openAccess, ev.openAccess_en,
-          ev.phone, ev.email, ev.website,
+          ev.phone, ev.email, ev.website, ev.pending ? t("pendingBadge") : "",
         ]
           .concat(ev.people, ev.people_en, ev.works, ev.works_en, ev.tags, ev.tags_en, ev.sources, ev.sources_en)
           .join(" ")
@@ -437,7 +467,7 @@
   }
 
   function advancedFilterCount() {
-    return state.filters.tags.size + (state.filters.archaeology ? 1 : 0);
+    return state.filters.tags.size + (state.filters.archaeology ? 1 : 0) + (state.filters.pending ? 1 : 0);
   }
 
   function syncFilterBadge() {
@@ -482,6 +512,8 @@
     });
     const arch = $("#draft-archaeology");
     if (arch) arch.checked = state.draft.archaeology;
+    const pd = $("#draft-pending");
+    if (pd) pd.checked = state.draft.pending;
   }
 
   function buildTagFilters(tags) {
@@ -510,6 +542,7 @@
     state.popoverOpen = !!open;
     if (open) {
       state.draft.archaeology = state.filters.archaeology;
+      state.draft.pending = state.filters.pending;
       state.draft.tags = new Set(state.filters.tags);
       syncDraftChips();
       panel.removeAttribute("hidden");
@@ -522,6 +555,7 @@
 
   function applyDraftAndClose() {
     state.filters.archaeology = state.draft.archaeology;
+    state.filters.pending = state.draft.pending;
     state.filters.tags = new Set(state.draft.tags);
     setPopoverOpen(false);
     syncFilterBadge();
@@ -530,6 +564,7 @@
 
   function clearDraft() {
     state.draft.archaeology = false;
+    state.draft.pending = false;
     state.draft.tags = new Set();
     syncDraftChips();
   }
@@ -552,9 +587,12 @@
       ? '<p class="missing-en">' + escapeHtml(t("missingEn")) + "</p>"
       : "";
     const title = fieldText(ev, "title");
+    const pend = ev.pending
+      ? '<span class="badge-pending" title="' + escapeAttr(ev.pendingNote || t("pendingTitle")) + '">' + escapeHtml(t("pendingBadge")) + "</span>"
+      : "";
     return (
       '<article class="event-card ' + ev.side + '" data-id="' + escapeAttr(ev.id) + '" tabindex="0" role="button" aria-label="' + escapeAttr(title) + '">' +
-        '<p class="card-year">' + escapeHtml(fieldText(ev, "yearLabel")) + arch + "</p>" +
+        '<p class="card-year">' + escapeHtml(fieldText(ev, "yearLabel")) + arch + pend + "</p>" +
         '<h2 class="card-title">' + escapeHtml(title) + "</h2>" +
         missing +
         (ev.image ? '<img class="card-thumb" loading="lazy" alt="" src="' + escapeAttr(ev.image.thumb || ev.image.src) + '" onerror="this.remove()" />' : "") +
@@ -661,6 +699,39 @@
       .join("");
   }
 
+  function repoName(r) {
+    return state.lang === "en" && r.name_en ? r.name_en : r.name;
+  }
+
+  function repoContactHtml(r) {
+    return ["phone", "email", "website"].map(function (k) {
+      return r[k] ? linkHtml(k, r[k]) : "";
+    }).filter(Boolean).join("<br>");
+  }
+
+  function renderRepos() {
+    const sec = $("#repos-section");
+    const body = $("#repos-body");
+    if (!sec || !body) return;
+    const list = state.repos || [];
+    sec.hidden = list.length === 0;
+    if (!list.length) return;
+    body.innerHTML = list.map(function (r) {
+      const pick = function (k) { return state.lang === "en" && r[k + "_en"] ? r[k + "_en"] : (r[k] || ""); };
+      const img = r.image && r.image.thumb
+        ? '<a href="' + escapeAttr(r.image.page) + '" target="_blank" rel="noopener noreferrer" title="' + escapeAttr([r.image.author, r.image.license].filter(Boolean).join(" · ")) + '"><img class="repo-thumb" loading="lazy" alt="" src="' + escapeAttr(r.image.thumb) + '" onerror="this.remove()" /></a>'
+        : "";
+      return '<tr id="repo-' + escapeAttr(r.id) + '">' +
+        "<td>" + img + "<strong>" + escapeHtml(repoName(r)) + "</strong></td>" +
+        "<td>" + escapeHtml(pick("type")) + "</td>" +
+        "<td>" + escapeHtml(pick("address")) + "</td>" +
+        '<td class="col-phone">' + repoContactHtml(r) + "</td>" +
+        '<td class="col-openAccess">' + escapeHtml(pick("openAccess")) + "</td>" +
+        "<td>" + escapeHtml(pick("note")) + "</td>" +
+      "</tr>";
+    }).join("");
+  }
+
   function renderRefs() {
     const sec = $("#refs-section");
     const list = $("#refs-list");
@@ -765,6 +836,25 @@
     } else {
       findSec.hidden = true;
       findEl.innerHTML = "";
+    }
+
+    const holdSec = $("#detail-hold-sec");
+    const holdEl = $("#detail-hold");
+    if (holdSec && holdEl) {
+      const hs = ev.holdings.map(function (id) { return state.repoIndex.get(id); }).filter(Boolean);
+      const parts = hs.map(function (r) {
+        const img = r.image && r.image.thumb ? '<img class="repo-thumb" loading="lazy" alt="" src="' + escapeAttr(r.image.thumb) + '" onerror="this.remove()" />' : "";
+        const c = repoContactHtml(r);
+        return '<li>' + img + '<a href="#repo-' + escapeAttr(r.id) + '">' + escapeHtml(repoName(r)) + "</a>" + (c ? '<div class="hold-contact">' + c + "</div>" : "") + "</li>";
+      }).concat(ev.holdingsOther.map(function (n) { return "<li>" + escapeHtml(n) + "</li>"; }));
+      holdSec.hidden = parts.length === 0;
+      holdEl.innerHTML = parts.join("");
+    }
+    const pendSec = $("#detail-pending-sec");
+    if (pendSec) {
+      pendSec.hidden = !ev.pending;
+      const note = state.lang === "en" ? (ev.pendingNote_en || t("pendingDefault")) : (ev.pendingNote || t("pendingDefault"));
+      $("#detail-pending").textContent = note;
     }
 
     fillList("detail-people", "detail-people-sec", listText(ev, "people"));
@@ -874,6 +964,7 @@
     render();
     renderRefs();
     renderLostBooks();
+    renderRepos();
     if (viewport) viewport.scrollTop = top;
     if (state.activeId) openDetail(state.activeId);
   }
@@ -931,6 +1022,8 @@
       state.draft.archaeology = e.target.checked;
     });
     $("#draft-archaeology").addEventListener("click", function (e) { e.stopPropagation(); });
+    $("#draft-pending").addEventListener("change", function (e) { state.draft.pending = e.target.checked; });
+    $("#draft-pending").addEventListener("click", function (e) { e.stopPropagation(); });
 
     $("#filter-confirm").addEventListener("click", function (e) {
       e.preventDefault();
@@ -1048,12 +1141,15 @@
       state.events = ensureChronological((data.events || []).map(normalizeEvent));
       state.refs = Array.isArray(data.references) ? data.references.filter(function (r) { return r && r.id && r.text; }) : [];
       state.refIndex = new Map(state.refs.map(function (r, i) { return [r.id, i + 1]; }));
+      state.repos = Array.isArray(data.repositories) ? data.repositories.filter(function (r) { return r && r.id && r.name; }) : [];
+      state.repoIndex = new Map(state.repos.map(function (r) { return [r.id, r]; }));
       indexTagTranslations(state.events);
       applyChrome();
       buildTagFilters(collectTags(state.events));
       render();
       renderRefs();
       renderLostBooks();
+      renderRepos();
     } catch (err) {
       console.error(err);
       $("#load-error").hidden = false;

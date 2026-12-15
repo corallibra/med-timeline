@@ -1252,3 +1252,18 @@ body {
 .repo-figure figcaption{font-size:.8em;opacity:.8}
 .finds-table td.col-openAccess{min-width:15em;font-size:.85em}
 .finds-table td.col-address{min-width:11em}
+
+/* v1.6 待考据与收藏机构 */
+.badge-pending{display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;font-size:.72em;line-height:1.6;background:#fff4e0;color:#9a5b00;border:1px dashed #d99a2b;vertical-align:middle}
+.detail-pending p{background:#fff8ec;border-left:3px solid #d99a2b;padding:6px 10px;border-radius:4px;font-size:.9em}
+.hold-list{list-style:none;padding:0;margin:0}
+.hold-list li{display:flow-root;margin:0 0 10px}
+.hold-list .repo-thumb{float:left;width:72px;height:48px;object-fit:cover;border-radius:4px;margin:0 8px 4px 0}
+.hold-contact{font-size:.82em;opacity:.85}
+.repos-table .repo-thumb{display:block;width:96px;height:64px;object-fit:cover;border-radius:4px;margin-bottom:4px}
+.repos-table td{vertical-align:top}
+.repos-table td.col-openAccess{min-width:12em;font-size:.85em}
+.repos-table tr:target{outline:2px solid #d99a2b}
+@media (prefers-color-scheme: dark){.badge-pending{background:#3a2a10;color:#f3c37a}.detail-pending p{background:#2b2214}}
+.repos-table td:nth-child(2){white-space:nowrap!important;min-width:5em}
+.repos-table td:nth-child(3){min-width:12em}

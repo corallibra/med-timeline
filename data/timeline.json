@@ -4711,11 +4711,12 @@
    "archaeology": true,
    "refs": [
     "r0228",
-    "r0945"
+    "r0945",
+    "r0972"
    ],
    "holdings": [],
    "pending": true,
-   "pendingNote": "已检得相关整理本或研究著作（见参考文献），但未逐卷核实其中医药内容的具体卷次与页码，书目细节据用户提供书目，有待考据。",
+   "pendingNote": "已检得海昏简牍整理研究的综述（见参考文献），但未核实其中方技类医药简的具体内容，有待考据。",
    "foundDate": "2011—2016年",
    "foundDate_en": "2011–2016",
    "foundSite": "江西南昌新建区墩墩山海昏侯刘贺墓",
@@ -7233,7 +7234,9 @@
    ],
    "refs": [
     "r0228",
-    "r0944"
+    "r0944",
+    "r0948",
+    "r0949"
    ],
    "image": null,
    "repoImage": {
@@ -7244,10 +7247,7 @@
     "author": "Rolf Müller",
     "caption": "新疆博物馆（收藏机构/遗址相关照片）",
     "caption_en": "新疆博物馆 (repository/site photo)"
-   },
-   "pending": true,
-   "pendingNote": "已检得相关整理本或研究著作（见参考文献），但未逐卷核实其中医药内容的具体卷次与页码，书目细节据用户提供书目，有待考据。",
-   "pendingNote_en": "A related critical edition or study has been found (see references), but the volume and pages containing the medical material have not been verified."
+   }
   },
   {
    "foundDate": "",
@@ -7294,12 +7294,10 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided)"
    ],
    "refs": [
-    "r0230"
+    "r0950",
+    "r0951"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "本次检索未检得可核实的整理本版次信息（出版年、页码）或馆藏目录页，不予编造；待查原书。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "id": "east-tao-hongjing-fuxingjue-zangfu-yongyao-fayao",
@@ -7762,12 +7760,9 @@
     "Preliminary Catalogue of TCM Ancient Texts (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r0952"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "本次检索未检得可核实的整理本版次信息（出版年、页码）或馆藏目录页，不予编造；待查原书。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -8222,12 +8217,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-supplied bibliography)"
    ],
    "refs": [
-    "r0228"
+    "r0953"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -9351,12 +9343,9 @@
     "Preliminary Catalogue of TCM Classics (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r0989"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "本次检索未检得可核实的整理本版次信息（出版年、页码）或馆藏目录页，不予编造；待查原书。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -9605,12 +9594,10 @@
     "Preliminary Catalogue of TCM Ancient Texts (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r0973",
+    "r0992"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "本次检索未检得可核实的整理本版次信息（出版年、页码）或馆藏目录页，不予编造；待查原书。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "id": "west-hunayn-ibn-ishaq",
@@ -9894,12 +9881,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-supplied bibliography)"
    ],
    "refs": [
-    "r0228"
+    "r1006"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -13160,12 +13144,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r0997"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "id": "east-xu-shuwei-shanghan",
@@ -15649,12 +15630,10 @@
     "Preliminary Catalogue of TCM Ancient Texts (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r0954",
+    "r0955"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "本次检索未检得可核实的整理本版次信息（出版年、页码）或馆藏目录页，不予编造；待查原书。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -15703,12 +15682,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r0993"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -19488,12 +19464,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided bibliography)"
    ],
    "refs": [
-    "r0228"
+    "r0956"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -19598,12 +19571,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r0998"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -19722,12 +19692,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided list)"
    ],
    "refs": [
-    "r0228"
+    "r0957"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -20463,12 +20430,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided list)"
    ],
    "refs": [
-    "r0228"
+    "r0958"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -20724,12 +20688,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided bibliography)"
    ],
    "refs": [
-    "r0228"
+    "r0959"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -21881,12 +21842,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided list)"
    ],
    "refs": [
-    "r0228"
+    "r1008"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -22748,12 +22706,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided bibliography)"
    ],
    "refs": [
-    "r0228"
+    "r0999"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -23123,11 +23078,12 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r0228",
+    "r1000"
    ],
    "image": null,
    "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
+   "pendingNote": "CiNii 检得万全同题材著作《痘疹世医心法》12卷的著录，但与《万氏家传痘疹心法》是否为同书异名尚未核实，暂标待考据。",
    "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
   },
   {
@@ -23931,12 +23887,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided bibliography)"
    ],
    "refs": [
-    "r0228"
+    "r1001"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "id": "west-garcia-de-orta",
@@ -24130,12 +24083,9 @@
     "Preliminary Catalogue of TCM Classics (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r0960"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "id": "east-yiti-tang-yihui",
@@ -24841,11 +24791,12 @@
     "Preliminary Catalogue of TCM Classics (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r0961",
+    "r0974"
    ],
    "image": null,
    "pending": true,
-   "pendingNote": "本次检索未检得可核实的整理本版次信息（出版年、页码）或馆藏目录页，不予编造；待查原书。",
+   "pendingNote": "已检得曲直濑道三及其学派的研究论文（见参考文献），但未核实其中论及本书的具体内容，书目细节有待考据。",
    "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
   },
   {
@@ -25321,12 +25272,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r0962"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -26282,12 +26230,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided list)"
    ],
    "refs": [
-    "r0228"
+    "r0963"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -26448,12 +26393,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided list)"
    ],
    "refs": [
-    "r0228"
+    "r1009"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -26812,12 +26754,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided bibliography)"
    ],
    "refs": [
-    "r0228"
+    "r0964"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -26868,12 +26807,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided bibliography)"
    ],
    "refs": [
-    "r0228"
+    "r0964"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "id": "east-wang-kentang-zhengzhi",
@@ -27686,12 +27622,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided bibliography)"
    ],
    "refs": [
-    "r0228"
+    "r0965"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "id": "west-london-pharmacopoeia",
@@ -28987,12 +28920,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided list)"
    ],
    "refs": [
-    "r0228"
+    "r0996"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -29569,12 +29499,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided bibliography)"
    ],
    "refs": [
-    "r0228"
+    "r1002"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -30397,12 +30324,10 @@
     "Preliminary Catalogue of TCM Classics (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r0987",
+    "r0988"
    ],
    "image": null,
-   "pending": true,
-   "pendingNote": "国立国会图书馆数字馆藏有《本草纲目》（pid 1287025，据NDL参考协同数据库）；是否为和刻本版次待核；refs待补。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue.",
    "holdings": [
     "ndl-jp"
    ]
@@ -33804,12 +33729,9 @@
     "Preliminary Catalogue of TCM Classics (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r0966"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "本次检索未检得可核实的整理本版次信息（出版年、页码）或馆藏目录页，不予编造；待查原书。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -34906,12 +34828,9 @@
     "Preliminary Catalogue of TCM Classics (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r0967"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "id": "west-fauchard-dentistry",
@@ -36950,12 +36869,9 @@
     "Preliminary Catalogue of TCM Classics (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r0968"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -37053,12 +36969,9 @@
     "Preliminary Catalogue of TCM Classics (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r0969"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "本次检索未检得可核实的整理本版次信息（出版年、页码）或馆藏目录页，不予编造；待查原书。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -37109,12 +37022,10 @@
     "Preliminary Catalogue of TCM Classics (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r0990",
+    "r0991"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "本次检索未检得可核实的整理本版次信息（出版年、页码）或馆藏目录页，不予编造；待查原书。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -38617,12 +38528,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r0994"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "id": "east-you-yi-jinkui-yi-1768",
@@ -38813,12 +38721,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r0970"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -39220,12 +39125,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r0971"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "id": "east-shen-jinao-zabing-yuanliu-xizhu-1773",
@@ -41379,13 +41281,10 @@
    "confidence": "low",
    "archaeology": false,
    "refs": [
-    "r0228"
+    "r0975"
    ],
    "holdings": [],
    "holdingsOther": [],
-   "pending": true,
-   "pendingNote": "未检得现代整理本、数字化本或馆藏目录页，成书年代据用户书目；Commons 仅见《伤寒论浅注补正》影印件，非同一书",
-   "pendingNote_en": "No publicly verifiable source found yet; details follow the user-supplied catalogue.",
    "sources": [],
    "sources_en": []
   },
@@ -41597,12 +41496,9 @@
     "Preliminary Catalogue of TCM Classics (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r0976"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -41653,12 +41549,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r0977"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "id": "west-laennec-stethoscope",
@@ -42007,12 +41900,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r1005"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "id": "east-chen-nianzu-yixue-congzhong-lu",
@@ -44267,12 +44157,9 @@
     "Preliminary Catalogue of TCM Classics (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r0995"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -45200,12 +45087,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r1003"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "id": "west-nightingale-nursing",
@@ -46206,12 +46090,9 @@
     "Preliminary Catalogue of TCM Classics (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r1007"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "id": "west-koch-pasteur-germ",
@@ -46276,8 +46157,6 @@
    ],
    "archaeology": false,
    "holdings": [],
-   "pending": true,
-   "pendingNote": "未检得具体书目、现代整理本或数字化本；年代为概略，据用户书目。",
    "id": "east-kerr-translations",
    "year": 1871,
    "yearLabel": "1871—1900前后（据用户书目，待核）",
@@ -46287,9 +46166,10 @@
    "summary": "嘉约翰在广州博济医局主持医疗与教学，并组织翻译西医书籍，涉及内外科与药物学。具体书目、刊行年与版本未经核实，本条仅作条目占位，需补充可核查的书目与馆藏出处。",
    "summary_en": "John Kerr at Canton's Boji hospital oversaw translation of Western medical works; specific titles, dates and editions remain unverified.",
    "confidence": "low",
-   "refs": [],
+   "refs": [
+    "r0978"
+   ],
    "holdingsOther": [],
-   "pendingNote_en": "No publicly verifiable source found yet; details follow the user-supplied catalogue.",
    "sources": [],
    "sources_en": []
   },
@@ -47570,12 +47450,9 @@
     "Preliminary Catalogue of TCM Classics (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r1010"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "id": "east-shibuzhai-yishu-1886",
@@ -47613,12 +47490,9 @@
    "confidence": "low",
    "archaeology": false,
    "refs": [
-    "r0228"
+    "r0979"
    ],
    "holdings": [],
-   "pending": true,
-   "pendingNote": "本轮检索未获出处；刊行年代据用户书目",
-   "pendingNote_en": "No publicly verifiable source found yet; details follow the user-supplied catalogue.",
    "holdingsOther": [],
    "sources": [],
    "sources_en": []
@@ -47648,8 +47522,6 @@
    ],
    "archaeology": false,
    "holdings": [],
-   "pending": true,
-   "pendingNote": "未检得现代整理本、馆藏目录或数字化本，成书年代据用户书目；搜索未命中。",
    "id": "east-dezhen-quanti-tongkao-1886",
    "year": 1886,
    "yearLabel": "1886（据用户书目，待核）",
@@ -47659,9 +47531,10 @@
    "summary": "德贞（John Dudgeon）为来华英国医生，所著《全体通考》是晚清西医解剖学汉译著作之一。本条出版年代与版本依据用户书目，尚未检得可公开核查的现代整理本、馆藏目录或数字化本，需补证。",
    "summary_en": "A Chinese anatomy work by John Dudgeon, a physician in China; date and edition follow the user's list and remain unverified.",
    "confidence": "low",
-   "refs": [],
+   "refs": [
+    "r0980"
+   ],
    "holdingsOther": [],
-   "pendingNote_en": "No publicly verifiable source found yet; details follow the user-supplied catalogue.",
    "sources": [],
    "sources_en": []
   },
@@ -47902,12 +47775,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r0981"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -48439,12 +48309,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r0982"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "foundDate": "",
@@ -48992,12 +48859,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r0983"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "id": "east-zhongxi-huitong-yijing-jingyi-1892",
@@ -50467,8 +50331,6 @@
    ],
    "archaeology": false,
    "holdings": [],
-   "pending": true,
-   "pendingNote": "未检得具体书目、整理本或馆藏目录；搜索未命中。",
    "id": "east-ding-fubao-translations",
    "year": 1909,
    "yearLabel": "20世纪初（据用户书目，待核）",
@@ -50478,9 +50340,10 @@
    "summary": "丁福保在清末民初译介大量日本医书并编纂丛书，是西医知识经日本传入中国的重要渠道。具体书目、出版年与版本未核实，需补充可公开核查的书目、整理本或馆藏目录。",
    "summary_en": "Ding Fubao translated many Japanese medical books in the late Qing and early Republic; titles, dates and editions remain unverified.",
    "confidence": "low",
-   "refs": [],
+   "refs": [
+    "r0984"
+   ],
    "holdingsOther": [],
-   "pendingNote_en": "No publicly verifiable source found yet; details follow the user-supplied catalogue.",
    "sources": [],
    "sources_en": []
   },
@@ -50637,12 +50500,9 @@
     "Preliminary Catalogue of TCM Ancient Books (user-provided)"
    ],
    "refs": [
-    "r0228"
+    "r1004"
    ],
-   "image": null,
-   "pending": true,
-   "pendingNote": "暂未检得可公开核查的现代整理本、数字化本或研究文献；书名、作者与成书年代据用户提供的《中医药古籍初步编目（1949年前）》，有待考据。",
-   "pendingNote_en": "No publicly verifiable modern edition, digitised copy or study found yet; title, author and date follow the user-supplied catalogue."
+   "image": null
   },
   {
    "id": "west-ehrlich-salvarsan",
@@ -51576,13 +51436,10 @@
    "confidence": "low",
    "archaeology": false,
    "refs": [
-    "r0228"
+    "r1011"
    ],
    "holdings": [],
    "holdingsOther": [],
-   "pending": true,
-   "pendingNote": "未检得现代整理本、数字化本或馆藏目录页，成书年代据用户书目",
-   "pendingNote_en": "No publicly verifiable source found yet; details follow the user-supplied catalogue.",
    "sources": [],
    "sources_en": []
   },
@@ -52212,13 +52069,10 @@
    "confidence": "low",
    "archaeology": false,
    "refs": [
-    "r0228"
+    "r0985"
    ],
    "holdings": [],
    "holdingsOther": [],
-   "pending": true,
-   "pendingNote": "未检得现代整理本、数字化本或馆藏目录页，成书年代据用户书目",
-   "pendingNote_en": "No publicly verifiable source found yet; details follow the user-supplied catalogue.",
    "sources": [],
    "sources_en": []
   },
@@ -52557,13 +52411,10 @@
    "confidence": "low",
    "archaeology": false,
    "refs": [
-    "r0228"
+    "r0986"
    ],
    "holdings": [],
    "holdingsOther": [],
-   "pending": true,
-   "pendingNote": "未检得现代整理本、数字化本或馆藏目录页，成书年代据用户书目",
-   "pendingNote_en": "No publicly verifiable source found yet; details follow the user-supplied catalogue.",
    "sources": [],
    "sources_en": []
   },
@@ -61937,6 +61788,262 @@
   {
    "id": "r0947",
    "text": "李耕冬. 彝族医药史[M]. 成都: 四川民族出版社, 1990."
+  },
+  {
+   "id": "r0948",
+   "text": "王珍仁, 孙慧珍. 吐鲁番出土文书中所见祖国医药方研究[J]. 国家图书馆学刊, 1997."
+  },
+  {
+   "id": "r0949",
+   "text": "戴应新. 祖国医药学史的重要文献——《吐鲁番出土文书》学习札记[J]. 文博, 1984."
+  },
+  {
+   "id": "r0950",
+   "text": "吴中朝. 《黄帝虾蟆经》时间医学思想探赜[J]. 山西中医, 1990."
+  },
+  {
+   "id": "r0951",
+   "text": "朱玉. 《黄帝虾蟆经》的针刺禁忌研究[J]. 中医临床研究, 2014."
+  },
+  {
+   "id": "r0952",
+   "text": "张瑞贤. 龙门药方释疑[M]. 郑州: 河南医科大学出版社, 1999."
+  },
+  {
+   "id": "r0953",
+   "text": "甄权, 尚志钧. 药性论·药性趋向分类论（辑释本）[M]. 合肥: 安徽科学技术出版社, 2006."
+  },
+  {
+   "id": "r0954",
+   "text": "惠宏. 俄藏黑水城汉文医药文献概要[J]. 国医论坛, 2005."
+  },
+  {
+   "id": "r0955",
+   "text": "梁松涛. 黑水城出土西夏文医药文献价值刍议[J]. 保定学院学报, 2011."
+  },
+  {
+   "id": "r0956",
+   "text": "陈自明. 《妇人良方》校注补遗[M]. 上海: 上海科学技术出版社, 1991."
+  },
+  {
+   "id": "r0957",
+   "text": "李玉清. 《伤寒明理续论》的特色及不足[J]. 国医论坛, 2001."
+  },
+  {
+   "id": "r0958",
+   "text": "杨卓寅. 江西十大名医谱（续）二：崔嘉彦与《崔氏脉诀》[J]. 江西中医药, 1984."
+  },
+  {
+   "id": "r0959",
+   "text": "李熊飞. 秘传眼科龙木论校注[M]. 北京: 人民卫生出版社, 1998."
+  },
+  {
+   "id": "r0960",
+   "text": "杨银芳. 《齐苏书》述评[J]. 饮食保健, 2020."
+  },
+  {
+   "id": "r0961",
+   "text": "远藤次郎. 《启迪集》与日本医学之自立[J]. 中国科技史杂志, 2012."
+  },
+  {
+   "id": "r0962",
+   "text": "夏黎明. 孙文垣医案选按[M]. 北京: 中国医药科技出版社, 2012."
+  },
+  {
+   "id": "r0963",
+   "text": "万全. 万氏家传保命歌括[M]. 武汉: 湖北科学技术出版社, 1986."
+  },
+  {
+   "id": "r0964",
+   "text": "王翠翠. 王肯堂未辑《古今医统正脉全书》再考[J]. 中医药导报, 2022."
+  },
+  {
+   "id": "r0965",
+   "text": "马学博. 殷仲春与《医藏书目》[J]. 中医文献杂志, 1995."
+  },
+  {
+   "id": "r0966",
+   "text": "陈普. 傣医《嘎牙山哈雅》中“路”（骨）的初步研究[J]. 云南中医学院学报, 2008."
+  },
+  {
+   "id": "r0967",
+   "text": "朱国祥. 从贵州彝族医学文献《启谷署》看彝族“医药”文化特色[J]. 四川民族学院学报, 2015."
+  },
+  {
+   "id": "r0968",
+   "text": "高鼓峰, 唐文吉, 唐文奇. 医宗己任编[M]. 北京: 学苑出版社, 2011."
+  },
+  {
+   "id": "r0969",
+   "text": "钱超尘. 宋板《千金要方》是如何流入日本的[J]. 世界中西医结合杂志, 2008."
+  },
+  {
+   "id": "r0970",
+   "text": "徐大椿. 徐灵胎医书全集[M]. 太原: 山西科学技术出版社, 2001."
+  },
+  {
+   "id": "r0971",
+   "text": "陈琼. 试论《老老恒言》的养生观点[J]. 中医文献杂志, 2001."
+  },
+  {
+   "id": "r0972",
+   "text": "西汉海昏侯刘贺墓出土简牍整理与研究课题组. 典册琳琅：海昏简牍整理与研究的新进展[J]. 中国史研究动态, 2020."
+  },
+  {
+   "id": "r0973",
+   "text": "王尧. 法藏敦煌藏文文献解题目录[M]. 北京: 民族出版社, 1999."
+  },
+  {
+   "id": "r0974",
+   "text": "马骏. 日本医家曲直濑道三的养生思想研究[J]. 世界中医药, 2015."
+  },
+  {
+   "id": "r0975",
+   "text": "唐宗海. 金匮要略浅注补正[M]. 太原: 山西科学技术出版社, 2010."
+  },
+  {
+   "id": "r0976",
+   "text": "吴宁澜. 保婴易知录[M]. 上海: 上海科学技术出版社, 2000."
+  },
+  {
+   "id": "r0977",
+   "text": "陈修园. 伤寒医诀串解 伤寒真方歌括[M]. 北京: 学苑出版社, 2012."
+  },
+  {
+   "id": "r0978",
+   "text": "张远来. 嘉约翰及其博济医院对中国现代化的贡献[J]. 金陵神学志, 2014."
+  },
+  {
+   "id": "r0979",
+   "text": "陆懋修. 世补斋医书[M]. 北京: 中医古籍出版社, 2014."
+  },
+  {
+   "id": "r0980",
+   "text": "高晞. “解剖学”中文译名的由来与确定——以德贞《全体通考》为中心[J]. 历史研究, 2008."
+  },
+  {
+   "id": "r0981",
+   "text": "蔡永敏. 夏云集及《保赤推拿法》[J]. 按摩与导引, 1995."
+  },
+  {
+   "id": "r0982",
+   "text": "邓楚玉. 浅析《刺疔捷法》的特色及学术价值[J]. 环球中医药, 2020."
+  },
+  {
+   "id": "r0983",
+   "text": "干祖望. 《白喉忌表抉微》作者[J]. 江苏中医, 1993."
+  },
+  {
+   "id": "r0984",
+   "text": "王桢. 丁福保编译的医书及其价值评析[J]. 中医药文化, 2025."
+  },
+  {
+   "id": "r0985",
+   "text": "陈仁山. 药物出产辨（三）[J]. 中药与临床, 2010."
+  },
+  {
+   "id": "r0986",
+   "text": "马祥. 《光华医药杂志》“女医专号”特点评述[J]. 世界中西医结合杂志, 2013."
+  },
+  {
+   "id": "r0987",
+   "text": "牧野富太郎. 本草綱目の和刻本[EB/OL]. 国立国会図書館サーチ, (1917-07-31)[2026-12-15]. https://ndlsearch.ndl.go.jp/books/R100000136-I1390858553268049536."
+  },
+  {
+   "id": "r0988",
+   "text": "木村孟淳, 船山信次, 磯田道史. 長井長義の父,長井琳章が所有した和刻本「本草綱目」[EB/OL]. 国立国会図書館サーチ. [2026-12-15]. https://ndlsearch.ndl.go.jp/books/R000000004-I030198756."
+  },
+  {
+   "id": "r0989",
+   "text": "横井裕人. 《大同类聚方》的编纂与其意义[J]. 日本历史, 2025, 926: 1-17."
+  },
+  {
+   "id": "r0990",
+   "text": "张仲景, 天野俊英. 订正仲景全书伤寒论注 15巻[M]. 1792."
+  },
+  {
+   "id": "r0991",
+   "text": "李橓清, 天野俊英. 御纂医宗金鉴 15巻[M]. 1792."
+  },
+  {
+   "id": "r0992",
+   "text": "谷田伸治. 敦煌本チベット文治療書Pelliot tibétain 1057試訳[J]. 智山学報, 2016."
+  },
+  {
+   "id": "r0993",
+   "text": "杜思敬, 张璧. 云岐子论经络迎随补泻法：附窦太师流注指要赋[M]. 1955."
+  },
+  {
+   "id": "r0994",
+   "text": "王琦. 医林指月[M]. 1767."
+  },
+  {
+   "id": "r0995",
+   "text": "下津寿泉. 幼科证治大全[M]. 1955."
+  },
+  {
+   "id": "r0996",
+   "text": "权依经, 李民听. 五运六气详解与运用[M]. 兰州: 甘肃科学技术出版社, 1987."
+  },
+  {
+   "id": "r0997",
+   "text": "郭稽中. 产育宝庆方 2卷[M]."
+  },
+  {
+   "id": "r0998",
+   "text": "陶华. 伤寒琐言 1卷[M]."
+  },
+  {
+   "id": "r0999",
+   "text": "魏直, 吴勉学. 痘疹博爱心鉴 2巻[M]. 1716."
+  },
+  {
+   "id": "r1000",
+   "text": "万全, 赵烨, 彭端吾. 痘疹世医心法 12巻[M]. 1692."
+  },
+  {
+   "id": "r1001",
+   "text": "薛铠. 保婴全书[M]. 1978."
+  },
+  {
+   "id": "r1002",
+   "text": "李中梓, 尤乘. 善成堂增订士材三书 8巻[M]."
+  },
+  {
+   "id": "r1003",
+   "text": "王士雄. 潜斋医学丛书十四种[M]."
+  },
+  {
+   "id": "r1004",
+   "text": "陈修园. 陈修园医书七十二种[M]. 1988."
+  },
+  {
+   "id": "r1005",
+   "text": "陈修园. 南雅堂医书全集[M]. 1960."
+  },
+  {
+   "id": "r1006",
+   "text": "昝殷. 食医心鉴[M]. 1924."
+  },
+  {
+   "id": "r1007",
+   "text": "费伯雄. 医醇賸义 4卷；医方论 4卷[M]. 1875."
+  },
+  {
+   "id": "r1008",
+   "text": "汪机, 储全根, 万四妹. 医学原理[M]. 北京: 中国中医药出版社, 2009."
+  },
+  {
+   "id": "r1009",
+   "text": "龚云林. 小儿推拿方脉活婴秘旨全书[M]. 南京: 江苏人民出版社, 1958."
+  },
+  {
+   "id": "r1010",
+   "text": "梁廉夫, 黄鑫. 不知医必要[M]. 北京: 中医古籍出版社, 2012."
+  },
+  {
+   "id": "r1011",
+   "text": "沈伟东. 医界春秋：1926—1937：民国中医变局中的人和事[M]. 桂林: 广西师范大学出版社, 2011."
   }
  ],
  "lostBooks": [
